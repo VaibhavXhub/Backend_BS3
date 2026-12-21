@@ -1,0 +1,18 @@
+io = entire server 
+socket = a single user 
+
+on() => Listening an event 
+emit() => firing an event 
+
+
+"connection" event = fires when a new user connects to the server 
+"disconnect" event = fires when a connected user is disconnected from the server
+
+=> agar client event ko fire kr raha hai to server event ko listen kareaga 
+=> aur agar server event ko fire kar rha hai to client event ko listen karega
+
+
+socket.emit() => jis user ka event listen hua hai usi user ko response wal event fire hoga 
+io.emit() => koi bi user event fire kare and server listen kare to server ka ye event sare users ko jayega 
+socket.broadcase.emti() => jis user ne fire kiya hai usko chorke baki sare users ko jayega 
+
