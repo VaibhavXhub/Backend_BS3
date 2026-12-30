@@ -8,8 +8,7 @@ import {
   comparePassword,
 } from "../utils/auth.utils.js";
 import Session from "../models/session.model.js";
-import { decode } from "jsonwebtoken";
-import { compare } from "bcryptjs";
+
 
 export const registerUser = async (req, res) => {
   const { username, email, password } = req.body;

@@ -11,10 +11,13 @@ const io = new Server(httpServer, {
   },
 });
 let i = 0;
+
 instrument(io, {
   auth: false,
   mode: "development",
 });
+
+
 io.on("connection", (socket) => {
   i++;
   console.log(`${i} ${i > 1 ? "users" : "user"} connected ${socket.id}`);

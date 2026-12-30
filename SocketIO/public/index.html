@@ -83,14 +83,11 @@
       });
 
       socket.on("receivedMessage",(message)=>{
-        // console.log(message);
       const messageItem = createMessage(message)
       console.log(messageItem)
       messages.appendChild(messageItem)
-
       })
 
-      socket.on("receivedMessage",)
     </script>
   </body>
 </html>

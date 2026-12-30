@@ -1,0 +1,9 @@
+1.npm init -y 
+2.npm i -D typescript @types/node -> install typescript as dev dependency
+3.npx tsc --init -> to install the tsconfig.json file 
+
+4. #watch type-checking and keep the output visible
+npx tsc --watch --preserveWatchOutput
+
+5. ****DEV script***
+  = npx tsx watch --clear-screen=false src/server.ts
